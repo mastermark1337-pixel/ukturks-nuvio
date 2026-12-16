@@ -1,0 +1,936 @@
+{
+  "name": "UK Turks Sources",
+  "version": "1.0.1",
+  "description": "Port of every movie and TV source from the UK Turks app (PyEmbed providers): 40 TMDB scrapers plus 4 torrent providers.",
+  "author": "ollie",
+  "scrapers": [
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "Castle OTT aggregator API (api.hlowb.com) with encrypted responses and per-language tracks.",
+      "version": "1.0.0",
+      "filename": "scrapers/castle.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://api.hlowb.com/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mpd"
+      ],
+      "limited": false
+    },
+    {
+      "id": "fsharetv",
+      "name": "FshareTV",
+      "description": "FshareTV (fsharetv.cc) IMDB search and source API.",
+      "version": "1.0.0",
+      "filename": "scrapers/fsharetv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://fsharetv.cc/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "hdhub",
+      "name": "HDHub4u",
+      "description": "HDHub4u Stremio-compatible addon stream feed.",
+      "version": "1.0.0",
+      "filename": "scrapers/hdhub.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://hdhub.thevolecitor.qzz.io/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "description": "MovieBlast app API (app.cloud-mb.xyz) with HMAC-signed video links.",
+      "version": "1.0.0",
+      "filename": "scrapers/movieblast.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://app.cloud-mb.xyz/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive site search with HubCloud / GDrive link extraction.",
+      "version": "1.0.0",
+      "filename": "scrapers/moviesdrive.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://new6.moviesdrive.cyou/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "NetMirror newtv API across Netflix, PrimeVideo, Hotstar and Disney.",
+      "version": "1.0.0",
+      "filename": "scrapers/netmirror.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://net89.cc/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "description": "ShowBox proxy API and FebBox share extraction. Requires FebBox ui cookie in settings.",
+      "version": "1.0.0",
+      "filename": "scrapers/showbox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://www.febbox.com/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "hasSettings": true
+    },
+    {
+      "id": "streamflix",
+      "name": "StreamFlix",
+      "description": "StreamFlix (api.streamflix.app) catalogue with Firebase websocket episode lookup.",
+      "version": "1.0.0",
+      "filename": "scrapers/streamflix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://api.streamflix.app/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidapi",
+      "name": "VidAPI",
+      "description": "VidAPI / vaplayer streamdata resolver with subtitles.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidapi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://streamdata.vaplayer.ru/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "description": "VidLink (vidlink.pro) API via enc-dec.app, expands HLS master playlists.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidlink.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://vidlink.pro/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidnest",
+      "name": "VidNest",
+      "description": "VidNest multi-backend resolver (MoviesAPI, HollyMovieHD, VidLink, MovieBox, Videasy and more).",
+      "version": "1.0.0",
+      "filename": "scrapers/vidnest.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "description": "VidRock (vidrock.net) AES-encrypted server map with playlist resolution.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidrock.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://vidrock.net/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidzee",
+      "name": "Vidzee",
+      "description": "Vidzee player API across 14 servers with AES-GCM key and link decryption.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidzee.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://player.vidzee.wtf/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "description": "VixSrc (vixsrc.to) token-signed HLS master playlist.",
+      "version": "1.0.0",
+      "filename": "scrapers/vixsrc.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://vixsrc.to/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false
+    },
+    {
+      "id": "s111477",
+      "name": "111477",
+      "description": "111477 multi-server embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/s111477.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidbolt",
+      "name": "VidBolt",
+      "description": "VidBolt embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidbolt.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "yastream",
+      "name": "YaStream",
+      "description": "YaStream embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/yastream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "watchout",
+      "name": "WatchOut",
+      "description": "WatchOut embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/watchout.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidspark",
+      "name": "VidSpark",
+      "description": "VidSpark embed resolver with HLS variant sorting.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidspark.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "braflix",
+      "name": "Braflix",
+      "description": "Braflix embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/braflix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "MovieBox embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/moviebox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidlux",
+      "name": "VidLux",
+      "description": "VidLux embed resolver with AES-256-GCM stream decryption.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidlux.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "threeeyedraven",
+      "name": "ThreeEyedRaven",
+      "description": "ThreeEyedRaven embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/threeeyedraven.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "purstream",
+      "name": "PurStream",
+      "description": "PurStream embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/purstream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "fsonline",
+      "name": "FSOnline",
+      "description": "FSOnline embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/fsonline.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "thugtv",
+      "name": "ThugTV",
+      "description": "ThugTV embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/thugtv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "framextv",
+      "name": "FrameXTV",
+      "description": "FrameXTV embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/framextv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "lmscript",
+      "name": "LMScript",
+      "description": "LMScript embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/lmscript.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidqueen",
+      "name": "VidQueen",
+      "description": "VidQueen API (api.vidqueen.st) manifest and mp4 resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidqueen.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "description": "Willow embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/willow.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "trendimovies",
+      "name": "TrendiMovies",
+      "description": "TrendiMovies embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/trendimovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "cinebros",
+      "name": "CineBros",
+      "description": "CineBros embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/cinebros.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "lookmovie",
+      "name": "LookMovie",
+      "description": "LookMovie episode and storage resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/lookmovie.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "netplayz",
+      "name": "NetPlayz",
+      "description": "NetPlayz hwnou API with AES-CBC link decryption.",
+      "version": "1.0.0",
+      "filename": "scrapers/netplayz.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "meowtv",
+      "name": "MeowTV",
+      "description": "MeowTV ticket API across 7 servers.",
+      "version": "1.0.0",
+      "filename": "scrapers/meowtv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "hexa",
+      "name": "Hexa",
+      "description": "Hexa challenge/redeem API with encrypted payloads.",
+      "version": "1.0.0",
+      "filename": "scrapers/hexa.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "cno",
+      "name": "CNO",
+      "description": "CNO embed resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/cno.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidvault",
+      "name": "VidVault",
+      "description": "VidVault conversion job resolver.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidvault.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "rivestream",
+      "name": "RiveStream",
+      "description": "RiveStream backend fetch with custom hashing.",
+      "version": "1.0.0",
+      "filename": "scrapers/rivestream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "vidly",
+      "name": "Vidly",
+      "description": "Vidly blob decryption with HLS bandwidth ladder.",
+      "version": "1.0.0",
+      "filename": "scrapers/vidly.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    },
+    {
+      "id": "comet",
+      "name": "Comet",
+      "description": "Comet Stremio addon (debrid required). Fill in at least one debrid API key in settings.",
+      "version": "1.0.0",
+      "filename": "scrapers/comet.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://comet.elfhosted.com/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "hasSettings": true
+    },
+    {
+      "id": "easynews",
+      "name": "Easynews",
+      "description": "Easynews Usenet search (account credentials required in settings).",
+      "version": "1.0.0",
+      "filename": "scrapers/easynews.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://members.easynews.com/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "limited": false,
+      "hasSettings": true
+    },
+    {
+      "id": "supreme",
+      "name": "SUPREME",
+      "description": "SUPREME torrent aggregator via debrid (debrid API key required in settings).",
+      "version": "1.0.0",
+      "filename": "scrapers/supreme.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://sup-nyp1.onrender.com/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "hasSettings": true
+    },
+    {
+      "id": "torrentio",
+      "name": "Torrentio",
+      "description": "Torrentio Stremio addon with seeders-sorted magnets and debrid links.",
+      "version": "1.0.0",
+      "filename": "scrapers/torrentio.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "logo": "https://torrentio.strem.fun/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false
+    }
+  ]
+}
