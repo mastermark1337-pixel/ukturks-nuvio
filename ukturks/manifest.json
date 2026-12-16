@@ -9,7 +9,7 @@
       "name": "Castle",
       "description": "Castle OTT aggregator API (api.hlowb.com) with encrypted responses and per-language tracks.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/castle.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/castle.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -31,7 +31,7 @@
       "name": "FshareTV",
       "description": "FshareTV (fsharetv.cc) IMDB search and source API.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/fsharetv.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/fsharetv.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -52,7 +52,7 @@
       "name": "HDHub4u",
       "description": "HDHub4u Stremio-compatible addon stream feed.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/hdhub.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/hdhub.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -73,7 +73,7 @@
       "name": "MovieBlast",
       "description": "MovieBlast app API (app.cloud-mb.xyz) with HMAC-signed video links.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/movieblast.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/movieblast.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -94,7 +94,7 @@
       "name": "MoviesDrive",
       "description": "MoviesDrive site search with HubCloud / GDrive link extraction.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/moviesdrive.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/moviesdrive.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -115,7 +115,7 @@
       "name": "NetMirror",
       "description": "NetMirror newtv API across Netflix, PrimeVideo, Hotstar and Disney.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/netmirror.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/netmirror.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -136,7 +136,7 @@
       "name": "ShowBox",
       "description": "ShowBox proxy API and FebBox share extraction. Requires FebBox ui cookie in settings.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/showbox.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/showbox.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -158,7 +158,7 @@
       "name": "StreamFlix",
       "description": "StreamFlix (api.streamflix.app) catalogue with Firebase websocket episode lookup.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/streamflix.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/streamflix.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -180,7 +180,7 @@
       "name": "VidAPI",
       "description": "VidAPI / vaplayer streamdata resolver with subtitles.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidapi.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidapi.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -201,7 +201,7 @@
       "name": "VidLink",
       "description": "VidLink (vidlink.pro) API via enc-dec.app, expands HLS master playlists.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidlink.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidlink.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -222,7 +222,7 @@
       "name": "VidNest",
       "description": "VidNest multi-backend resolver (MoviesAPI, HollyMovieHD, VidLink, MovieBox, Videasy and more).",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidnest.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidnest.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -243,7 +243,7 @@
       "name": "VidRock",
       "description": "VidRock (vidrock.net) AES-encrypted server map with playlist resolution.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidrock.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidrock.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -264,7 +264,7 @@
       "name": "Vidzee",
       "description": "Vidzee player API across 14 servers with AES-GCM key and link decryption.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidzee.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidzee.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -285,7 +285,7 @@
       "name": "VixSrc",
       "description": "VixSrc (vixsrc.to) token-signed HLS master playlist.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vixsrc.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vixsrc.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -305,7 +305,7 @@
       "name": "111477",
       "description": "111477 multi-server embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/s111477.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/s111477.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -326,7 +326,7 @@
       "name": "VidBolt",
       "description": "VidBolt embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidbolt.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidbolt.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -347,7 +347,7 @@
       "name": "YaStream",
       "description": "YaStream embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/yastream.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/yastream.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -368,7 +368,7 @@
       "name": "WatchOut",
       "description": "WatchOut embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/watchout.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/watchout.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -389,7 +389,7 @@
       "name": "VidSpark",
       "description": "VidSpark embed resolver with HLS variant sorting.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidspark.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidspark.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -410,7 +410,7 @@
       "name": "Braflix",
       "description": "Braflix embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/braflix.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/braflix.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -431,7 +431,7 @@
       "name": "MovieBox",
       "description": "MovieBox embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/moviebox.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/moviebox.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -452,7 +452,7 @@
       "name": "VidLux",
       "description": "VidLux embed resolver with AES-256-GCM stream decryption.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidlux.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidlux.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -473,7 +473,7 @@
       "name": "ThreeEyedRaven",
       "description": "ThreeEyedRaven embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/threeeyedraven.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/threeeyedraven.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -494,7 +494,7 @@
       "name": "PurStream",
       "description": "PurStream embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/purstream.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/purstream.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -515,7 +515,7 @@
       "name": "FSOnline",
       "description": "FSOnline embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/fsonline.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/fsonline.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -536,7 +536,7 @@
       "name": "ThugTV",
       "description": "ThugTV embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/thugtv.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/thugtv.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -557,7 +557,7 @@
       "name": "FrameXTV",
       "description": "FrameXTV embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/framextv.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/framextv.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -578,7 +578,7 @@
       "name": "LMScript",
       "description": "LMScript embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/lmscript.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/lmscript.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -599,7 +599,7 @@
       "name": "VidQueen",
       "description": "VidQueen API (api.vidqueen.st) manifest and mp4 resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidqueen.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidqueen.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -620,7 +620,7 @@
       "name": "Willow",
       "description": "Willow embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/willow.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/willow.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -641,7 +641,7 @@
       "name": "TrendiMovies",
       "description": "TrendiMovies embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/trendimovies.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/trendimovies.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -662,7 +662,7 @@
       "name": "CineBros",
       "description": "CineBros embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/cinebros.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/cinebros.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -683,7 +683,7 @@
       "name": "LookMovie",
       "description": "LookMovie episode and storage resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/lookmovie.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/lookmovie.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -704,7 +704,7 @@
       "name": "NetPlayz",
       "description": "NetPlayz hwnou API with AES-CBC link decryption.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/netplayz.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/netplayz.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -725,7 +725,7 @@
       "name": "MeowTV",
       "description": "MeowTV ticket API across 7 servers.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/meowtv.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/meowtv.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -746,7 +746,7 @@
       "name": "Hexa",
       "description": "Hexa challenge/redeem API with encrypted payloads.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/hexa.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/hexa.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -767,7 +767,7 @@
       "name": "CNO",
       "description": "CNO embed resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/cno.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/cno.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -788,7 +788,7 @@
       "name": "VidVault",
       "description": "VidVault conversion job resolver.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidvault.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidvault.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -809,7 +809,7 @@
       "name": "RiveStream",
       "description": "RiveStream backend fetch with custom hashing.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/rivestream.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/rivestream.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -830,7 +830,7 @@
       "name": "Vidly",
       "description": "Vidly blob decryption with HLS bandwidth ladder.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/vidly.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/vidly.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -851,7 +851,7 @@
       "name": "Comet",
       "description": "Comet Stremio addon (debrid required). Fill in at least one debrid API key in settings.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/comet.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/comet.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -873,7 +873,7 @@
       "name": "Easynews",
       "description": "Easynews Usenet search (account credentials required in settings).",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/easynews.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/easynews.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -894,7 +894,7 @@
       "name": "SUPREME",
       "description": "SUPREME torrent aggregator via debrid (debrid API key required in settings).",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/supreme.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/supreme.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -916,7 +916,7 @@
       "name": "Torrentio",
       "description": "Torrentio Stremio addon with seeders-sorted magnets and debrid links.",
       "version": "1.0.0",
-      "filename": "https://cdn.jsdelivr.net/gh/mastermark1337-pixel/ukturks-nuvio@main/ukturks/scrapers/torrentio.js",
+      "filename": "https://raw.githubusercontent.com/mastermark1337-pixel/ukturks-nuvio/main/ukturks/scrapers/torrentio.js",
       "supportedTypes": [
         "movie",
         "tv"
