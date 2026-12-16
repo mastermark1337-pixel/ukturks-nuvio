@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UK Turks Sources — Nuvio plugin</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 48px 20px; background: #0b0c0e; color: #d8dade;
+         font: 15px/1.6 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 20px; letter-spacing: .04em; margin: 0 0 4px; color: #fff; }
+  p.sub { margin: 0 0 32px; color: #7d838c; }
+  code, pre { background: #14161a; border: 1px solid #22262c; border-radius: 6px; }
+  code { padding: 2px 6px; color: #9fe0b4; }
+  pre { padding: 14px 16px; overflow-x: auto; color: #9fe0b4; }
+  table { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #1b1e23; }
+  th { color: #7d838c; font-weight: 500; }
+  td.ok { color: #6fd08c; }
+  td.dead { color: #6f7680; }
+  a { color: #7fb8f0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>UK Turks Sources</h1>
+  <p class="sub">44 movie &amp; TV scrapers ported from the UKTurks APK (PyEmbed providers). Nuvio plugin repo.</p>
+
+  <p>Add in Nuvio &rarr; Settings &rarr; Plugins &rarr; Add repository:</p>
+  <pre>https://mastermark1337-pixel.github.io/ukturks-nuvio</pre>
+
+  <p>Manifest: <a href="manifest.json">manifest.json</a></p>
+
+  <table>
+    <thead><tr><th>Provider</th><th>Type</th><th>Last live check</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</main>
+<script>
+const live = new Set(["castle","streamflix","vidlink","hexa","lmscript","s111477","braflix","lookmovie","meowtv","netmirror","netplayz","purstream","threeeyedraven","vixsrc","watchout","torrentio"]);
+fetch("manifest.json").then(r => r.json()).then(m => {
+  document.getElementById("rows").innerHTML = m.scrapers.map(s => {
+    const up = live.has(s.id);
+    return `<tr><td>${s.name}</td><td>${s.supportedTypes.join(" / ")}</td>`
+      + `<td class="${up ? "ok" : "dead"}">${up ? "streams returned" : "no source / endpoint offline"}</td></tr>`;
+  }).join("");
+});
+</script>
+</body>
+</html>
